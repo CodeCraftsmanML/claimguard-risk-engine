@@ -1,0 +1,35 @@
+# Environment & secrets (NEVER commit passwords)
+.env
+.env.local
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Data files (keep folders, ignore large CSVs)
+data/raw/*.csv
+data/raw/*.xlsx
+data/generated/*.csv
+data/generated/*.xlsx
+
+# Trained ML model binaries (optional — comment out if you want to commit a tiny .pkl)
+ml/*.pkl
+ml/*.joblib
+
+# Local personal trackers
+project1_execution_order.xlsx
+
+# Logs & temp files
+*.log
+*.tmp
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
