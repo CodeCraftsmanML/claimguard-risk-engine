@@ -33,3 +33,7 @@ project1_execution_order.xlsx
 .idea/
 .DS_Store
 Thumbs.db
+
+# Local personal trackers
+Project_Execution_Order.xlsx
+Project_Structure.txt

@@ -1,0 +1,29 @@
+# ============================================================================
+# File:         requirements.txt
+# Project:      ClaimGuard Risk Engine — Health Insurance Claims ETL & Fraud Pipeline
+# Stack:        MySQL 8.0+, Python & Streamlit
+# Contributor:  Karan Makwana
+# Created Date: 2027-01-01
+# Description:  Lists all Python package dependencies for synthetic data
+#               generation, MySQL ETL connectivity, ML anomaly detection,
+#               and the interactive Streamlit dashboard.
+# ============================================================================
+
+# Data Handling & Synthetic Generation
+pandas>=2.0.0
+numpy>=1.24.0
+Faker>=24.0.0
+
+# Database Connectivity (MySQL) & Environment Secrets
+mysql-connector-python>=8.3.0
+SQLAlchemy>=2.0.0
+PyMySQL>=1.1.0
+python-dotenv>=1.0.0
+
+# Machine Learning & Model Persistence
+scikit-learn>=1.4.0
+joblib>=1.3.0
+
+# Web App UI & Interactive Charts
+streamlit>=1.32.0
+plotly>=5.20.0
